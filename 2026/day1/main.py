@@ -4,6 +4,7 @@ Reminds me of a LeetCode question I did recently.
 We will use bucket sort on the inputs.
 """
 
+
 def day_1() -> int:
     """
     Find the Top 3 most common elements and multiply them together
@@ -13,7 +14,7 @@ def day_1() -> int:
     L_LEAST_COMMON = 3
 
     # Open the file and read the lines.
-    with open('input.txt', 'r') as file:
+    with open("input.txt", "r") as file:
         lines: list[str] = file.readlines()
 
     # Convert lines to List[int]
@@ -34,16 +35,14 @@ def day_1() -> int:
         if frequency[-c]:
             top_k_frequent += frequency[-c]
 
+    a, b, c = top_k_frequent[0], top_k_frequent[1], top_k_frequent[2]
 
-    a,b,c = top_k_frequent[0], top_k_frequent[1], top_k_frequent[2]
+    d, e, f = top_k_frequent[-1], top_k_frequent[-2], top_k_frequent[-3]
 
-    d,e,f = top_k_frequent[-1], top_k_frequent[-2], top_k_frequent[-3]
-
-    return a*b*c, d*e*f
+    return a * b * c, d * e * f
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     a, b = day_1()
     print("Part A: ", a)
     print("Part B: ", b)
-
