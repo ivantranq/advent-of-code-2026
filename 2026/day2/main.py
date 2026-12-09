@@ -8,8 +8,8 @@ def day_2() -> int:
     distances = {}
 
     for i, _ in enumerate(sequence):
-        for j in range(1,7): # include 6
-            distances[f"{sequence[i]}{sequence[(i+j) % 6]}"] = j
+        for j in range(1, 7):  # include 6
+            distances[f"{sequence[i]}{sequence[(i + j) % 6]}"] = j
 
     with open("input.txt", "r") as file:
         lines: list[str] = file.readlines()
@@ -29,7 +29,7 @@ def day_2() -> int:
     # Since we always start at r, the sequence to go would be: rvbgyo
     # Brute force method would be to iterate through the string.
     # Create 6 new strings with just their letters then join them
-    # in the desired sequence at the end. 
+    # in the desired sequence at the end.
 
     r, v, b, g, y, o = "", "", "", "", "", ""
 
@@ -58,7 +58,6 @@ def day_2() -> int:
         current = next
 
     print("Part B:", distance)
-
 
 
 if __name__ == "__main__":

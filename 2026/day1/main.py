@@ -10,9 +10,6 @@ def day_1() -> int:
     Find the Top 3 most common elements and multiply them together
     """
 
-    K_MOST_COMMON = 3
-    L_LEAST_COMMON = 3
-
     # Open the file and read the lines.
     with open("input.txt", "r") as file:
         lines: list[str] = file.readlines()
