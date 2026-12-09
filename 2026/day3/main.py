@@ -32,7 +32,7 @@ def day_3():
         for k in range(len(indices)-1):
             i = r + 1
             while i < len(tree_map):
-                if tree_map[r][k] == "#" and tree_map[r][k+1] == "#":
+                if tree_map[i][indices[k]] == "#" and tree_map[i][indices[k+1]] == "#":
                     square_count += 1
                 i += 1
 
